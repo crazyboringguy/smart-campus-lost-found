@@ -1,0 +1,29 @@
+# Local database configuration and environment overrides
+config/database.php
+.env
+.env.*
+!.env.example
+
+# User-uploaded content (retain the directory placeholder only)
+uploads/items/*
+!uploads/items/.gitkeep
+
+# Logs, temporary files, and caches
+*.log
+*.tmp
+*.temp
+*.cache
+*.bak
+*.swp
+*.swo
+*.pid
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.code-workspace
